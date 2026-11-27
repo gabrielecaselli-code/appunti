@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Note HTML e CSS</title>
+
+	<!-- PANORAMICA RAPIDA:
+	     - HTML definisce la struttura e i contenuti (titoli, testi, link, immagini, liste, tabelle).
+	     - CSS definisce l'aspetto grafico (colori, dimensioni, spaziature, bordi, allineamento).
+
+	     LE DUE MODALITA' DI CSS (intese come due distinzioni pratiche che incontri subito):
+
+	     1) DOVE SI SCRIVE IL CSS: Esterno vs Interno / Inline
+	        - CSS esterno: si scrive in un file .css separato e si collega con <link rel="stylesheet" href="...">
+	          (è la scelta migliore per progetti multipagina e codice pulito).
+	        - CSS interno: si scrive dentro un tag <style> nella sezione <head> della pagina.
+	        - CSS inline: si scrive direttamente sull'elemento con l'attributo style="..."
+	          (utile solo per prove rapide, ma scomodo da mantenere se ripetuto).
+
+	     2) COME SI SELEZIONANO GLI ELEMENTI: Selettore di tag vs Selettore di classe (.nome)
+	        - Selettore di tag (es. p, body, table): applica le regole a TUTTI gli elementi di quel tipo.
+	        - Selettore di classe (es. .blocco): inizia con il punto (.) e si applica SOLO agli elementi
+	          che hanno l'attributo class="blocco". Permette di personalizzare singoli elementi senza
+	          modificare tutti gli altri dello stesso tag. -->
+
+	<style>
+		/* Esempio di selettore di TAG: vale per tutti i <p> della pagina */
+		p {
+			font-size: 16px; /* imposta la dimensione del carattere */
+		}
+
+		/* Esempio di selettore di CLASSE (.blocco): vale solo per chi ha class="blocco" */
+		.blocco {
+			background-color: #f4f4f4; /* colore di sfondo */
+			padding: 12px; /* spazio interno tra bordo e contenuto */
+			margin-bottom: 12px; /* spazio esterno sotto il riquadro */
+			border-left: 4px solid #333; /* bordo verticale a sinistra */
+		}
+	</style>
+</head>
+<body>
+	<!-- I commenti HTML (tra <!-- e -->) sono note per chi legge il codice: il browser li ignora -->
+	<h1>HTML e CSS: note essenziali</h1>
+
+	<div class="blocco">
+		<h2>Cos'è l'HTML</h2>
+		<p>È un linguaggio di markup (non di programmazione): usa i tag per dare significato e struttura ai contenuti della pagina.</p>
+	</div>
+
+	<div class="blocco">
+		<h2>Le due modalità di CSS</h2>
+		<p><strong>Posizione del codice:</strong> CSS esterno (file .css collegato con &lt;link&gt;) oppure interno (&lt;style&gt;) / inline (attributo style="...").</p>
+		<p><strong>Selezione degli elementi:</strong> selettore di tag (colpisce tutti i tag di quel tipo) oppure selettore di classe con il punto (colpisce solo gli elementi con quella class).</p>
+	</div>
+
+	<footer>
+		<a href="tag_sito.html">Torna alla pagina dei tag</a>
+	</footer>
+</body>
+</html>
