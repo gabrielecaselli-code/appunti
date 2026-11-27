@@ -1,0 +1,31 @@
+c ..
+echo "#nome" >> README.md
+git init
+git add "nome"
+git commit -m "..."
+git remote set-url/add origin https://github.com/gabriele-code/repo.git
+git push -u origin min
+
+"per compilare un programma c++:clang++ -std=c++20 -Wall es2_array.cpp -o es2_array   
+ ./es2_array 
+"
+se ci fossero dei conflitti 
+git stash push -m -rebase 
+git push -u origin main
+
+conflitti tra cartelle
+
+rm -rf "nome/.git"
+git rm -r --cached "nome" 2>/dev/null || true
+git add "nome_cartella"
+git commit -m "..."
+git push
+
+se ci fossero conflitti tra i README.md e non fa fare ne git pull ne stash
+
+mv README.md README_desktop_backup.md
+git stash push --rebase
+mv README_desktop_backup.md README.md
+git add "nome_cartella"
+git commit -m "..."
+git push 
