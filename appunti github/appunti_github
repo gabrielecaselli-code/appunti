@@ -1,4 +1,4 @@
-c ..
+cd ..
 echo "#nome" >> README.md
 git init
 git add "nome"
@@ -29,3 +29,9 @@ mv README_desktop_backup.md README.md
 git add "nome_cartella"
 git commit -m "..."
 git push 
+
+nel caso rimanga blocato all'improviso
+
+rm -f /Users/gabriele/Desktop/.git/index.lock
+git checkout -- README.md
+mv ~/README_temp.md README.md
